@@ -197,7 +197,7 @@ PAGE = """
       <a class="button" href="#about">了解更多</a>
     </div>
     <img class="hero-photo"
-         src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85"
+         src="{{ url_for('static', filename='00b508b59871027132e6a76551eb02fe.jpg') }}"
          alt="个人头像">
   </header>
 
@@ -324,6 +324,18 @@ PAGE = """
     <p>如果你想交流、合作，或者只是想分享一个好点子，欢迎联系我。tele:18905620065</p>
     <a class="button" href="mailto:hello@example.com">发送邮件</a>
   </section>
+  <!-- 在这里粘贴照片、视频代码 -->
+<section id="gallery">
+  <h2>我的照片</h2>
+  <img src="{{ url_for('static', filename='b2db705f7e426928056c149bb38db2bb.jpg') }}" width="400" alt="个人照片">
+</section>
+
+<section id="video">
+  <h2>我的视频</h2>
+  <video width="480" controls>
+    <source src="{{ url_for('static', filename='afe111e91e15d3666dc96f86017d2828.mp4') }}" type="video/mp4">
+  </video>
+</section>
 
   <footer>
     © 2026年11月16日 黄老板的个人主页 · 用 Flask 制作
